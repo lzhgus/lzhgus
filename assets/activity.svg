@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
 <rect width="840" height="300" rx="16" fill="#edf7f4"/>
 <g font-family="Arial, sans-serif" fill="#102f41" font-size="21">
-<text x="30" y="49" font-size="34" font-weight="bold">1,018</text><text x="30" y="75" fill="#375765">Contributions</text>
-<text x="315" y="49" font-size="34" font-weight="bold">146</text><text x="315" y="75" fill="#375765">Active days</text>
-<text x="577" y="49" font-size="34" font-weight="bold">1,661</text><text x="577" y="75" fill="#375765">Stars · non-forks</text>
+<text x="30" y="49" font-size="34" font-weight="bold">1,023</text><text x="30" y="75" fill="#375765">Contributions</text>
+<text x="315" y="49" font-size="34" font-weight="bold">151</text><text x="315" y="75" fill="#375765">Active days</text>
+<text x="577" y="49" font-size="34" font-weight="bold">1,662</text><text x="577" y="75" fill="#375765">Stars · non-forks</text>
 <text x="30" y="114" fill="#215d60">Monthly contributions · Jan 2026 – Dec 20, 2026 UTC</text>
 <rect x="41" y="251" width="42" height="1" rx="4" fill="#46a497"/><text x="62" y="242" text-anchor="middle">3</text><text x="62" y="280" text-anchor="middle" fill="#375765">Jan</text>
 <rect x="106" y="252" width="42" height="0" rx="4" fill="#46a497"/><text x="127" y="243" text-anchor="middle">0</text><text x="127" y="280" text-anchor="middle" fill="#375765">Feb</text>
 <rect x="171" y="215" width="42" height="37" rx="4" fill="#46a497"/><text x="192" y="206" text-anchor="middle">89</text><text x="192" y="280" text-anchor="middle" fill="#375765">Mar</text>
 <rect x="236" y="151" width="42" height="101" rx="4" fill="#46a497"/><text x="257" y="142" text-anchor="middle">241</text><text x="257" y="280" text-anchor="middle" fill="#375765">Apr</text>
 <rect x="301" y="203" width="42" height="49" rx="4" fill="#46a497"/><text x="322" y="194" text-anchor="middle">116</text><text x="322" y="280" text-anchor="middle" fill="#375765">May</text>
-<rect x="366" y="235" width="42" height="17" rx="4" fill="#46a497"/><text x="387" y="226" text-anchor="middle">40</text><text x="387" y="280" text-anchor="middle" fill="#375765">Jun</text>
-<rect x="431" y="208" width="42" height="44" rx="4" fill="#46a497"/><text x="452" y="199" text-anchor="middle">106</text><text x="452" y="280" text-anchor="middle" fill="#375765">Jul</text>
+<rect x="366" y="236" width="42" height="16" rx="4" fill="#46a497"/><text x="387" y="227" text-anchor="middle">39</text><text x="387" y="280" text-anchor="middle" fill="#375765">Jun</text>
+<rect x="431" y="207" width="42" height="45" rx="4" fill="#46a497"/><text x="452" y="198" text-anchor="middle">107</text><text x="452" y="280" text-anchor="middle" fill="#375765">Jul</text>
 <rect x="496" y="234" width="42" height="18" rx="4" fill="#46a497"/><text x="517" y="225" text-anchor="middle">44</text><text x="517" y="280" text-anchor="middle" fill="#375765">Aug</text>
 <rect x="561" y="249" width="42" height="3" rx="4" fill="#46a497"/><text x="582" y="240" text-anchor="middle">6</text><text x="582" y="280" text-anchor="middle" fill="#375765">Sep</text>
-<rect x="626" y="186" width="42" height="66" rx="4" fill="#46a497"/><text x="647" y="177" text-anchor="middle">158</text><text x="647" y="280" text-anchor="middle" fill="#375765">Oct</text>
-<rect x="691" y="199" width="42" height="53" rx="4" fill="#46a497"/><text x="712" y="190" text-anchor="middle">127</text><text x="712" y="280" text-anchor="middle" fill="#375765">Nov</text>
-<rect x="756" y="215" width="42" height="37" rx="4" fill="#18567a"/><text x="777" y="206" text-anchor="middle">88</text><text x="777" y="280" text-anchor="middle" fill="#375765">Dec</text>
+<rect x="626" y="186" width="42" height="66" rx="4" fill="#46a497"/><text x="647" y="177" text-anchor="middle">157</text><text x="647" y="280" text-anchor="middle" fill="#375765">Oct</text>
+<rect x="691" y="198" width="42" height="54" rx="4" fill="#46a497"/><text x="712" y="189" text-anchor="middle">128</text><text x="712" y="280" text-anchor="middle" fill="#375765">Nov</text>
+<rect x="756" y="213" width="42" height="39" rx="4" fill="#18567a"/><text x="777" y="204" text-anchor="middle">93</text><text x="777" y="280" text-anchor="middle" fill="#375765">Dec</text>
 </g></svg>
